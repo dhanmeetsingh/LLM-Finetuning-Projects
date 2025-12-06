@@ -1,0 +1,70 @@
+Job Title: Junior Full-Stack Developer (React & Node.js)
+
+Location: Toronto, ON
+Type: Full-time
+
+About Us
+
+XYZ Company is a fast-growing tech organization dedicated to building intuitive, high-quality digital experiences. We focus on crafting responsive, user-centered web applications that solve real problems. Our culture is built on innovation, collaboration, and continuous learning—where everyone has the opportunity to grow and make an impact.
+
+Position Summary
+
+We’re looking for a passionate Junior Full-Stack Developer with hands-on experience in React and Node.js. In this role, you’ll collaborate with senior engineers to build, enhance, and maintain scalable web applications. If you’re eager to learn, excited about modern web technologies, and thrive in dynamic environments, this role is for you.
+
+Key Responsibilities
+
+Work with the development team to build and maintain web applications using React (front end) and Node.js (back end).
+
+Assist in designing, developing, and consuming RESTful APIs and microservices.
+
+Write clean, maintainable, and well-structured code following best practices.
+
+Participate in code reviews, debugging sessions, and troubleshooting efforts.
+
+Improve application performance, responsiveness, and overall UX.
+
+Stay updated with trends and best practices in front-end and back-end development.
+
+Support testing, deployment, and continuous integration processes.
+
+Qualifications
+
+Bachelor’s degree in Computer Science, Web Development, or a related field (or equivalent practical experience).
+
+1+ years of hands-on experience with JavaScript, React, and Node.js (internships and personal projects welcome).
+
+Solid understanding of HTML, CSS, and JavaScript fundamentals.
+
+Familiarity with Git and common command-line workflows.
+
+Understanding of REST APIs, client-server architecture, and basic web protocols.
+
+Basic knowledge of databases such as MongoDB or MySQL is an asset.
+
+Strong problem-solving skills and keen attention to detail.
+
+Good communication skills and a collaborative mindset.
+
+Curiosity and willingness to learn new tools, frameworks, and technologies.
+
+Nice-to-Have Skills
+
+Experience with UI tools/frameworks like Bootstrap or Tailwind CSS.
+
+Familiarity with state management tools such as Redux or Zustand.
+
+Exposure to testing frameworks (Jest, Mocha) or TDD principles.
+
+Basic understanding of cloud platforms like AWS, Azure, or GCP.
+
+What We Offer
+
+Hands-on mentorship from experienced developers.
+
+Opportunities to work on meaningful, real-world projects.
+
+A supportive, inclusive, and collaborative team culture.
+
+Flexible work hours and a hybrid work setup (if applicable).
+
+Professional development support and clear pathways for career growth.
